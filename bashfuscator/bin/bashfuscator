@@ -78,6 +78,7 @@ def listMutatorType(mutators):
 
     for mutator in mutators:
         print(bold(f"\nName: {mutator.name}"))
+        print(f"Path: {mutator.longName}")
         print(f"Description: {mutator.description}")
         print(f"Size Rating: {mutator.sizeRating}")
         print(f"Time Rating: {mutator.timeRating}")
@@ -105,6 +106,7 @@ def listMutatorType(mutators):
             print("\nStubs:")
             for stub in mutator.stubs:
                 print(f"\n\tName: {stub.name}")
+                print(f"\tPath: {mutator.longName}/{stub.longName}")
                 print(f"\tSize Rating: {stub.sizeRating}")
                 print(f"\tTime Rating: {stub.timeRating}")
                 print(f"\tFile write: {stub.fileWrite}")
